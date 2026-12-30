@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>TRS Property premium demo</title>
+<meta name="description" content="TRS Property are property investors who buy houses, flats and buildings directly from owners.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Marcellus&display=swap">
+<style>
+:root{--dark:#231a1c;--dusk:#33495b;--glow:#f5a67c;--line:#d9d3d1;--soft:#5d5254}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--dark);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3,.serif{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance}h2{font-size:clamp(33px,4.6vw,52px)}h3{font-size:25px}
+a{color:inherit}img{display:block;max-width:100%}.in{max-width:1200px;margin:auto}.band{padding:clamp(60px,8.5vw,120px) max(5vw,18px)}.lead{font-size:19px;max-width:36em;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:3px;background:var(--glow);color:var(--dark);font:600 17px Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}.btn:hover{background:#ffc3a1}
+:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.note{background:var(--glow);font-size:14px;text-align:center;padding:6px 16px}
+.bar{position:sticky;top:0;z-index:20;height:76px;margin-bottom:-76px;color:#fff;transition:background .25s}.bar.solid{background:var(--dark)}
+nav{display:flex;gap:30px;align-items:center;height:76px;padding:0 max(5vw,18px)}nav .logo{font:400 26px Marcellus,Georgia,serif;margin-right:auto;text-decoration:none}
+.links{display:flex;gap:28px;align-items:center}.links a:not(.btn){display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;border-bottom:2px solid transparent}.links a:not(.btn):hover{border-color:var(--glow)}.links .btn{min-height:46px;padding:8px 20px}
+#menu{display:none;width:48px;height:48px;background:none;border:0;color:#fff;cursor:pointer}
+@media(max-width:860px){#menu{display:block}.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--dark);flex-direction:column;align-items:stretch;gap:4px;padding:10px max(5vw,18px) 24px}.open .links{display:flex}.bar.open{background:var(--dark)}.links .btn{margin-top:10px}}
+.hero{position:relative;min-height:clamp(620px,92vh,920px);display:flex;align-items:center;color:#fff;background:var(--dusk);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1d1a22e6,#1d1a22a6 38%,#1d1a2200 72%),linear-gradient(#1d1a2299,#1d1a2200 24%)}
+.hero>div{position:relative;z-index:1;width:100%;padding:120px max(5vw,18px) 60px}.hero h1{font-size:clamp(46px,7.2vw,88px);max-width:8em}.hero .lead{max-width:27em}
+.start{margin-top:32px;max-width:500px}.start label{display:block;font-weight:600;margin-bottom:8px}.start div{display:flex;gap:8px}.start input{flex:1;border:0}
+@media(max-width:700px){.hero{align-items:flex-end}.hero>img{object-position:80% 50%}.hero::after{background:linear-gradient(#1d1a2299,#1d1a2233 28%,#1d1a22e6 66%)}.hero>div{padding-bottom:96px}}
+input,textarea{width:100%;font:16px Figtree,sans-serif;padding:13px 14px;border:1.5px solid #8a7f81;border-radius:3px;background:#fff;color:var(--dark)}
+</style>
+<p class="note">Demo design. Contact details and wording are samples until confirmed.</p>
+<header class="bar" id="bar"><nav aria-label="Main"><a class="logo" href="#home">TRS Property</a><button id="menu" aria-label="Menu" aria-expanded="false"><svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><path d="M0 2H28M0 10H28M0 18H28" stroke="currentColor" stroke-width="2.4"/></svg></button><div class="links"><a href="#buy">What we buy</a><a href="#how">How it works</a><a href="#faq">Questions</a><a href="#about">About us</a><a class="btn" href="#contact">Contact us</a></div></nav></header>
+<main class="view" id="v-home">
+<section class="hero" id="home"><img src="hero.jpg" alt="A row of brick townhouses at dusk with lit windows and a wet street"><div><div class="in"><h1>We buy any property</h1><p class="lead">Selling a house, flat or building? We are property investors and we buy directly from owners.</p>
+<form class="start" id="s"><label for="pc">Where is your property?</label><div><input id="pc" placeholder="Postcode or address" autocomplete="off" required><button class="btn">Start</button></div></form></div></div></section>
+<style>
+.buy{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,90px);align-items:stretch}.buy img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.rows{list-style:none;margin:34px 0 0;padding:0}.rows li{display:grid;grid-template-columns:11em 1fr;gap:4px 20px;padding:17px 0;border-top:1px solid var(--line);align-items:baseline}.rows p{color:var(--soft)}
+@media(max-width:800px){.buy{grid-template-columns:1fr}.buy img{aspect-ratio:1;height:auto}}@media(max-width:480px){.rows li{grid-template-columns:1fr}}
+</style>
+<section class="band" id="buy"><div class="in buy"><img src="door.jpg" alt="A dark red front door with stone steps, a wall light and a lit living room window" loading="lazy"><div><h2>Whatever you own, in whatever condition</h2><p class="lead">You do not need to repair, clear or redecorate before you speak to us.</p>
+<ul class="rows"><li><h3>Houses</h3><p>Terraced, semi-detached, detached and bungalows.</p></li><li><h3>Flats</h3><p>Single flats or a whole block, leasehold or freehold.</p></li><li><h3>Rented homes</h3><p>With tenants living there, or empty between lets.</p></li><li><h3>Commercial</h3><p>Shops, offices and buildings with mixed use.</p></li><li><h3>Needs work</h3><p>Dated, damaged, unfinished or empty for years.</p></li><li><h3>Inherited</h3><p>Property you are selling as part of an estate.</p></li></ul></div></div></section>
+<style>
+.how{background:var(--dark);color:#fff}.steps{list-style:none;margin:52px 0 44px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.steps li{border-top:2px solid var(--glow);padding-top:22px}.steps p{margin-top:10px;color:#e4dcdb}
+@media(max-width:700px){.steps{grid-template-columns:1fr;margin:36px 0}}
+</style>
+<section class="band how" id="how"><div class="in"><h2>From first call to offer</h2><ol class="steps"><li><h3>Tell us about it</h3><p>Call, message or send the form. We need the address, the type of property and a little about its condition.</p></li><li><h3>We take a look</h3><p>We review the details and local prices, then arrange a visit at a time that suits you if we need one.</p></li><li><h3>You get our offer</h3><p>We explain the figure and answer your questions. If you accept, solicitors for both sides take it from there.</p></li></ol><a class="btn" href="#contact">Tell us about your property</a></div></section>
+<style>
+.wide img{width:100%;height:clamp(320px,46vw,640px);object-fit:cover}.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:44px}.why p{margin-top:8px;color:var(--soft)}
+@media(max-width:700px){.why{grid-template-columns:1fr;gap:26px}}
+</style>
+<section class="wide"><img src="high.jpg" alt="The townhouse row seen from above at dusk" loading="lazy"><div class="band"><div class="in"><h2>Why sell directly to an investor?</h2><div class="why"><div><h3>One buyer to deal with</h3><p>You speak to the people buying the property, not to a chain of middlemen.</p></div><div><h3>No public listing</h3><p>Your home is not advertised online, and there are no open-house weekends.</p></div><div><h3>Sold as it stands</h3><p>We look at the property as it is today and base our offer on that.</p></div></div></div></div></section>
+<style>
+.faq{background:#eef1f3}.faq .in{display:grid;grid-template-columns:2fr 3fr;gap:clamp(28px,6vw,90px)}details{border-top:1px solid #b4bec6}details:last-child{border-bottom:1px solid #b4bec6}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:68px;padding:12px 0;font-weight:600;font-size:18px}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;font-weight:400;line-height:1}details[open] summary::after{content:"\2212"}details p{padding:0 40px 22px 0}
+@media(max-width:800px){.faq .in{grid-template-columns:1fr}}
+</style>
+<section class="band faq" id="faq"><div class="in"><div><h2>Questions sellers ask</h2><p class="lead">If yours is not here, call or message us.</p></div><div>
+<details open><summary>Do I have to accept your offer?</summary><p>No. The decision is yours, and you can take time to compare it with other options.</p></details>
+<details><summary>Will I get the full market price?</summary><p>An investor's offer can be lower than the price an estate agent might achieve on the open market. We suggest getting another valuation so you can compare.</p></details>
+<details><summary>Do I need to do repairs first?</summary><p>No. Tell us about any problems you know of and we will take them into account.</p></details>
+<details><summary>Can I sell with tenants living there?</summary><p>Yes, you can talk to us about a tenanted property. Please have the tenancy agreement and rent details to hand.</p></details>
+<details><summary>Do I need a solicitor?</summary><p>Yes. You should have your own solicitor or licensed conveyancer to look after your side of the sale.</p></details></div></div></section>
+</main>
+<style>
+.ab{position:relative;background:var(--dark);color:#fff;padding-top:clamp(130px,14vw,180px)}.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}.ab h1{font-size:clamp(40px,5.6vw,68px)}.ab img{width:100%;aspect-ratio:7/6;object-fit:cover}.big{font-size:clamp(76px,11vw,132px);line-height:1;color:var(--glow);margin-top:34px}
+.ct .two{align-items:start}.ways{margin-top:30px}.ways a{display:block;padding:18px 0;border-top:1px solid var(--line);text-decoration:none}.ways a:hover strong{text-decoration:underline}.ways span{display:block;color:var(--soft);font-size:15px}.ways strong{font:400 clamp(22px,2.6vw,29px) Marcellus,Georgia,serif;overflow-wrap:anywhere}
+#f{background:#eef1f3;padding:clamp(20px,3.4vw,42px);display:grid;gap:16px}#f label{font-weight:600;display:grid;gap:6px}#done{font-weight:600}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+footer{background:var(--dark);color:#fff}footer.band{padding-block:52px 100px}footer .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}footer p,footer a{color:#e4dcdb;font-size:16px}footer .serif{font-size:27px;color:#fff;margin-bottom:10px}footer a{display:block;padding:7px 0;text-decoration:none}footer a:hover{text-decoration:underline}
+@media(max-width:700px){footer .in{grid-template-columns:1fr}}
+.wa{position:fixed;right:max(18px,2.4vw);bottom:20px;z-index:30;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:28px;background:#25d366;color:#06281a;font-weight:600;text-decoration:none;box-shadow:0 6px 20px #0005}.wa:hover{background:#4be285}
+#toast{position:fixed;right:max(18px,2.4vw);bottom:88px;z-index:30;max-width:300px;background:#fff;color:var(--dark);padding:16px 18px;border-radius:6px;box-shadow:0 8px 30px #0005;font-size:15px}
+</style>
+<main class="view" id="v-about">
+<section class="band ab" id="about"><div class="in two"><div><h1>Property investors, buying for ourselves</h1><p class="lead">TRS Property buys property to add to its own portfolio. When you sell to us, you deal with us from the first call to the offer.</p><p class="serif big">£10m</p><p>Portfolio of up to £10 million</p></div><img src="street.jpg" alt="Tree-lined pavement beside brick townhouses at dusk"></div></section>
+<section class="band ct" id="contact"><div class="in two"><div><h2>Tell us about your property</h2><p class="lead">Contact us in whichever way is easiest. The more you can tell us, the more useful our first answer will be.</p><div class="ways"><a href="tel:+442079460000"><span>Call</span><strong>020 7946 0000</strong></a><a class="wl" href="https://wa.me/442079460000"><span>WhatsApp</span><strong>Send a message or photos</strong></a><a href="mailto:hello@example.com"><span>Email</span><strong>hello@example.com</strong></a></div></div>
+<form id="f"><label>Your name<input id="nm" autocomplete="name" required></label><label>Phone number<input id="ph" type="tel" autocomplete="tel" required></label><label>Email<input id="em" type="email" autocomplete="email"></label><label>Property address<input id="ad" required></label><label>About the property<textarea id="ms" rows="4" placeholder="Type, number of bedrooms, condition"></textarea></label><button class="btn">Send enquiry</button><p id="done" role="status"></p></form></div></section>
+</main>
+<footer class="band"><div class="in"><div><p class="serif">TRS Property</p><p>Property investors buying directly from owners.</p><p style="margin-top:18px">Company number, registered address and privacy policy go here.</p></div><div><a href="#buy">What we buy</a><a href="#how">How it works</a><a href="#faq">Questions</a></div><div><a href="#about">About us</a><a href="#contact">Contact us</a><a href="tel:+442079460000">020 7946 0000</a></div></div></footer>
+<a class="wa wl" href="https://wa.me/442079460000"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2C6.700 2 2 6.500 2 12.200c0 2.300.8 4.400 2.200 6.100L3 24l5.800-1.900c1.300.5 2.700.7 4.200.7 6.300 0 11-4.500 11-10.300S19.300 2 13 2Z" fill="currentColor"/><path d="M8 10.500H18M8 14.500H15" stroke="#25d366" stroke-width="2"/></svg>WhatsApp</a>
+<div id="toast" role="status" hidden>Demo button. On the live site this opens a WhatsApp chat with your real number.</div>
+<script>
+{const $=i=>document.getElementById(i),bar=$('bar');let t;
+const paint=()=>bar.classList.toggle('solid',scrollY>60),shut=()=>{bar.classList.remove('open');$('menu').setAttribute('aria-expanded',false)};
+const show=()=>{const e=$(location.hash.slice(1)),el=e&&e.closest('.view')?e:$('home'),v=el.closest('.view');document.querySelectorAll('.view').forEach(x=>x.hidden=x!==v);shut();if(el===$('home')||el===$('about'))scrollTo({top:0,behavior:'instant'});else el.scrollIntoView();paint()};
+addEventListener('hashchange',show);addEventListener('scroll',paint,{passive:true});show();
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)show()}));
+$('menu').addEventListener('click',()=>$('menu').setAttribute('aria-expanded',bar.classList.toggle('open')));
+document.querySelectorAll('.wl').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('toast').hidden=false;clearTimeout(t);t=setTimeout(()=>$('toast').hidden=true,5000)}));
+$('s').addEventListener('submit',e=>{e.preventDefault();$('ad').value=$('pc').value;location.hash='contact'});
+$('f').addEventListener('submit',e=>{e.preventDefault();e.target.reset();$('done').textContent='This is a demo, so nothing was sent. On the live site this goes to your email.'});}
+</script>
+</body>
+</html>
