@@ -3,21 +3,25 @@ TRS PROPERTY WEBSITE
 Kholne ke liye: index.html par double click karein.
 Tamam files ek hi folder mein rakhein, warna pictures nahi dikhengi.
 
-LIVE KARNE SE PEHLE index.html MEIN YEH BADLEIN (Find and Replace)
-1. Phone:     020 7946 0000  aur  +442079460000
-2. WhatsApp:  wa.me/442079460000  (country code ke sath, + ke baghair)
-3. Email:     hello@example.com
-4. Naam:      TRS Property  (spelling client se confirm karein)
-5. Footer:    company number, registered address, privacy policy
-6. Demo line: <p class="note">...</p> wali poori line delete karein
+CLIENT KI DETAILS (site par lagi hui hain)
+TRS Property Limited, 07359 030748, admin@trspropertyltd.co.uk
+Unit 2, Swan Business Park, Sandpit Road, Dartford, Kent DA1 5ED
+Number ya email badalna ho to index.html mein Find and Replace karein:
+07359 030748, 447359030748 aur admin@trspropertyltd.co.uk
 
-WHATSAPP BUTTON CHALU KARNA
-Neeche <script> mein woh line delete karein jo is se shuru hoti hai:
-document.querySelectorAll('.wl')
+LIVE KARNE SE PEHLE
+1. Confirm karein ke 07359 030748 par WhatsApp chalta hai.
+2. Footer mein company number, registered address aur privacy policy lagayein.
+
+WHATSAPP PANEL
+WhatsApp button pehle site par hi ek panel kholta hai. Visitor message chun
+ya likh kar green button dabata hai, phir WhatsApp khulta hai.
+Panel ka text index.html mein id="chat" ke andar hai.
 
 CONTACT FORM
-Form abhi kuch nahi bhejta. Isay form service (jaise Formspree) ya
-apne server ke PHP code se connect karna hai, phir test enquiry bhejein.
+Form WhatsApp kholta hai jis mein enquiry pehle se likhi hoti hai. Visitor
+ko WhatsApp mein Send dabana hota hai. Us ke baad email ka link bhi aata hai.
+Is ke liye hosting par kuch lagane ki zaroorat nahi.
 
 PICTURES
 hero.jpg, door.jpg, street.jpg, high.jpg computer se banayi hui hain.

@@ -33,7 +33,6 @@ input,textarea{width:100%;font:17px var(--body);padding:14px 16px;border:1.5px s
 input:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px #96be4e99}
 
 /* ---------- Header ---------- */
-.note{background:var(--green);font-size:14px;text-align:center;padding:6px 16px}
 .bar{position:sticky;top:0;z-index:20;height:76px;margin-bottom:-76px;color:#fff;transition:background .35s}
 .bar.solid,.bar.open{background:var(--ink)}
 nav{display:flex;align-items:center;height:76px;padding:0 max(5vw,20px)}
@@ -67,6 +66,7 @@ nav{display:flex;align-items:center;height:76px;padding:0 max(5vw,20px)}
 .swoosh{position:absolute;overflow:visible;z-index:1;left:0;bottom:-1px;width:100%;height:clamp(80px,13vw,200px)}
 
 /* ---------- What we buy ---------- */
+#buy{position:relative;z-index:1;margin-top:-2px;background:#fff}
 .head{display:grid;grid-template-columns:7fr 4fr;gap:20px clamp(32px,6vw,90px);align-items:end;margin-bottom:clamp(36px,4.5vw,64px)}
 .head .lead{margin:0}
 .buy{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,3.4vw,52px)}
@@ -157,7 +157,32 @@ footer a:hover{text-decoration:underline}
 .flogo{height:120px;width:auto;margin-bottom:18px}
 .wa{position:fixed;right:max(18px,2.4vw);bottom:20px;z-index:30;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:28px;background:#25d366;color:#06281a;font-weight:700;text-decoration:none;box-shadow:0 6px 20px #0005;transition:transform .3s var(--ease),background .2s}
 .wa:hover{background:#4be285;transform:translateY(-3px)}
-#toast{position:fixed;right:max(18px,2.4vw);bottom:88px;z-index:30;max-width:300px;background:#fff;color:var(--ink);padding:16px 18px;border-radius:14px;box-shadow:0 8px 30px #0005;font-size:16px;line-height:1.45;animation:rise .4s var(--ease)}
+
+/* ---------- WhatsApp panel ---------- */
+#chat{position:fixed;right:max(18px,2.4vw);bottom:90px;z-index:31;width:min(380px,calc(100vw - 36px));max-height:calc(100dvh - 110px);overflow:auto;border-radius:22px;background:#fff;box-shadow:0 0 0 1px #04041a14,0 30px 80px -16px #04041a8c;transform-origin:100% 100%;animation:pop .4s var(--ease)}
+#chat header{display:flex;align-items:center;gap:14px;padding:18px 16px 18px 20px;background:var(--blue);color:#fff}
+#chat header img{border-radius:50%;flex:none}
+#chat header div{flex:1}
+#chat h2{font-size:20px;line-height:1.2;letter-spacing:-.015em;color:#fff}
+#chat header p{font-size:15px;line-height:1.3;margin-top:3px;color:#dfe2ff}
+#chat-x{display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;border-radius:50%;background:#ffffff1f;color:#fff;cursor:pointer;transition:background .2s}
+#chat-x:hover{background:#ffffff3d}
+#chat-x:focus-visible{outline-color:var(--green);outline-offset:1px}
+.talk{padding:22px 20px;background:var(--pale)}
+.bub{width:fit-content;max-width:300px;padding:13px 16px;border-radius:4px 18px 18px 18px;background:#fff;font-size:17px;line-height:1.4;box-shadow:0 1px 2px #04041a1f}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.picks button{min-height:44px;padding:8px 15px;border:1.5px solid var(--blue);border-radius:22px;background:#fff;color:var(--blue);font:600 15px var(--body);cursor:pointer;transition:background .2s,color .2s}
+.picks button:hover{background:var(--blue);color:#fff}
+#chat-f{padding:16px 20px 18px}
+#chat-f label{display:block;font-size:15px;font-weight:600;margin-bottom:7px}
+#chat-f div{display:flex;gap:10px;align-items:flex-end}
+#chat-f textarea{flex:1;resize:none;border-radius:16px;line-height:1.35}
+#chat-f button{display:grid;place-items:center;flex:none;width:54px;height:54px;border:0;border-radius:50%;background:#25d366;color:#06281a;cursor:pointer;transition:transform .3s var(--ease),background .2s}
+#chat-f button:hover{background:#4be285;transform:scale(1.06)}
+#chat-f p{margin-top:10px;font-size:14px;line-height:1.4;color:var(--soft)}
+.anim .bub{animation:rise .5s .15s var(--ease) both}
+.anim .picks button{animation:rise .5s .28s var(--ease) both}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.92)}}
 
 /* ---------- Smaller screens ---------- */
 @media(max-width:1000px){.buy{grid-template-columns:1fr}.buy .frame{min-height:0;aspect-ratio:4/3}}
