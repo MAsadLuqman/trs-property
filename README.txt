@@ -49,3 +49,8 @@ andar hain.
 
 FONTS
 Headings: Bricolage Grotesque. Text: Hanken Grotesk. (Google Fonts)
+
+GROUP OF COMPANIES
+Section index.html mein do jagah hai (Home aur About), aur naam footer mein
+bhi hain. Kuch badlein to teeno jagah badlein. Logos: logo-cd.png aur
+logo-sdjd.png, dono upload karein. Behtar file mile to isi naam se replace karein.
